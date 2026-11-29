@@ -1,4 +1,6 @@
-> **Submission mirror:** this is a single-commit snapshot kept under 10 MB. Releases (APK/desktop) and the GitHub Pages demo player live on the full repo: https://github.com/mrashieee/airmitra-challenge6
+> **Submission mirror.** This is a single-commit snapshot kept under 10 MB.
+>
+> **Main repository:** [github.com/mrashieee/airmitra-challenge6](https://github.com/mrashieee/airmitra-challenge6) — source, releases (APK/desktop), and the GitHub Pages demo player.
 
 # AirMitra — Household Air Coach
 
