@@ -1,3 +1,5 @@
+> **Submission mirror:** this is a single-commit snapshot kept under 10 MB. Releases (APK/desktop) and the GitHub Pages demo player live on the full repo: https://github.com/mrashieee/airmitra-challenge6
+
 # AirMitra — Household Air Coach
 
 > **Live:** https://airmitra-app.vercel.app  
