@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.airmitra.twa",
+      "sha256_cert_fingerprints": [
+        "E2:9D:03:77:E9:6A:98:52:D2:02:66:AD:31:40:9A:CD:5E:FF:CF:44:1C:60:3E:AB:7A:59:D0:78:F2:64:93:C4"
+      ]
+    }
+  }
+]
